@@ -23,7 +23,7 @@ curl -X POST http://127.0.0.1:8765/sum -H 'Content-Type: application/json' -d '{
 ```
 
 ### تشغيل الاختبارات
-python -m pytest -q
+python -m unittest discover -s tests -v
 
 ### المستودع
 رابط المستودع يُحفظ في projects.github_repo_url بعد النشر المعتمد.
@@ -52,7 +52,7 @@ curl -X POST http://127.0.0.1:8765/sum -H 'Content-Type: application/json' -d '{
 ```
 
 ### Running Tests
-python -m pytest -q
+python -m unittest discover -s tests -v
 
 ### Repository
 The repository URL is stored in projects.github_repo_url after approved publishing.

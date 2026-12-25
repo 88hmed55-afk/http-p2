@@ -48,7 +48,7 @@ python app.py
 
 ### الاختبار
 ```bash
-python -m pytest -q
+python -m unittest discover -s tests -v
 ```
 
 آخر تقرير QA مرصود: اختبارات ناجحة=5، فاشلة=0، استجابة HTTP=200، أخطاء lint/type=0/0.
@@ -116,7 +116,7 @@ The listening port reads the `PORT` environment variable when set (observed in s
 
 ### Tests
 ```bash
-python -m pytest -q
+python -m unittest discover -s tests -v
 ```
 
 Last observed QA report: tests_passed=5, tests_failed=0, http_status=200, lint_errors=0, type_errors=0.
