@@ -1,0 +1,34 @@
+{
+  "project_id": 2,
+  "language": "python",
+  "framework": "stdlib",
+  "tasks": [
+    {
+      "title": "Implement HTTP server and endpoints",
+      "description": "Create the main application logic using http.server.BaseHTTPRequestHandler to handle GET /health and POST /sum endpoints, including JSON parsing and input validation.",
+      "acceptance_criteria": [
+        "GET /health returns HTTP 200 and JSON {\"status\": \"ok\"}.",
+        "POST /sum with {\"numbers\": [1, 2, 3]} returns HTTP 200 and JSON {\"sum\": 6}.",
+        "POST /sum with {\"numbers\": []} returns HTTP 200 and JSON {\"sum\": 0}.",
+        "POST /sum with {\"numbers\": [1, \"a\"]} returns HTTP 400 and JSON containing an error key.",
+        "POST /sum with {\"numbers\": \"not a list\"} returns HTTP 400 and JSON containing an error key.",
+        "The service binds to port 8765 by default or the value of the PORT environment variable."
+      ],
+      "output_files": [
+        "app.py"
+      ],
+      "priority": 1
+    },
+    {
+      "title": "Implement integration tests",
+      "description": "Create a test suite using the unittest framework that spawns the server in a thread and validates all endpoint requirements.",
+      "acceptance_criteria": [
+        "Automated tests exist in the tests/ directory covering the above scenarios."
+      ],
+      "output_files": [
+        "tests/test_app.py"
+      ],
+      "priority": 2
+    }
+  ]
+}
